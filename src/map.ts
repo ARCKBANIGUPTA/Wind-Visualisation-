@@ -21,7 +21,7 @@ export class Map {
   }
 
   private initializeMap(): void {
-    if (this.map) return; // prevent multiple initializations
+    if (this.map) return;
 
     this.map = new maplibregl.Map({
       container: this.mapContainer,
@@ -32,21 +32,21 @@ export class Map {
     });
 
     this.map.on("load", () => {
-      // Add wind layer
+
       const windLayer = new WindLayer();
       this.map?.addLayer(windLayer.getLayer());
     });
 
-    // Add navigation control
+
     this.map.addControl(new maplibregl.NavigationControl(), "top-right");
 
-    // Add marker
+
     new maplibregl.Marker({ color: "#FF0000" })
       .setLngLat([139.7525, 35.6846])
       .addTo(this.map);
   }
 
-  // Method to destroy the map instance
+
   public destroy(): void {
     if (this.map) {
       this.map.remove();
