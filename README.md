@@ -10,10 +10,10 @@ Modern browser with WebGL2 support
 
 
 # Clone the repository
-git clone 
+git clone https://github.com/ARCKBANIGUPTA/Wind-Visualisation-.git
 
 # Navigate to project directory
-cd webglwind
+cd to the folder
 
 # Install dependencies
 npm install
